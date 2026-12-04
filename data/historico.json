@@ -2601,12 +2601,12 @@
  },
  {
   "dia": "2026-12-04",
-  "em": "2026-12-04T08:42:55+00:00",
+  "em": "2026-12-04T18:03:42+00:00",
   "competencias": {
    "nov/26": {
     "total": 240,
-    "concluidas": 0,
-    "percentual": 0.0
+    "concluidas": 2,
+    "percentual": 0.8
    },
    "out/26": {
     "total": 237,
