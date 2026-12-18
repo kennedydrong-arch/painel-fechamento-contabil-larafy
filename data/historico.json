@@ -2965,12 +2965,12 @@
  },
  {
   "dia": "2026-12-18",
-  "em": "2026-12-18T01:06:56+00:00",
+  "em": "2026-12-18T19:00:48+00:00",
   "competencias": {
    "nov/26": {
     "total": 236,
-    "concluidas": 22,
-    "percentual": 9.3
+    "concluidas": 24,
+    "percentual": 10.2
    },
    "out/26": {
     "total": 233,
