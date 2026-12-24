@@ -3118,5 +3118,31 @@
     "percentual": 41.6
    }
   }
+ },
+ {
+  "dia": "2026-12-24",
+  "em": "2026-12-24T02:43:41+00:00",
+  "competencias": {
+   "nov/26": {
+    "total": 236,
+    "concluidas": 31,
+    "percentual": 13.1
+   },
+   "out/26": {
+    "total": 233,
+    "concluidas": 72,
+    "percentual": 30.9
+   },
+   "set/26": {
+    "total": 227,
+    "concluidas": 80,
+    "percentual": 35.2
+   },
+   "ago/26": {
+    "total": 214,
+    "concluidas": 89,
+    "percentual": 41.6
+   }
+  }
  }
 ]
